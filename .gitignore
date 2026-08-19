@@ -1,0 +1,33 @@
+# 依存パッケージ
+node_modules/
+
+# ビルド生成物・キャッシュ
+dist/
+dist-ssr/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# ローカル環境変数
+.env
+.env.*
+!.env.example
+
+# ログ
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# エディタ固有の設定
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+
+# OS が生成するファイル
+.DS_Store
+Thumbs.db

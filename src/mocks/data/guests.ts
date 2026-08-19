@@ -1,0 +1,58 @@
+import type { Guest } from "@/shared/types/domain";
+
+export const seedGuests: Guest[] = [
+  {
+    id: "guest-a",
+    groupId: "group-a",
+    displayName: "A 様",
+    roomNumber: "1208",
+    profile: {
+      nationality: "Germany",
+      religion: "Islam",
+      languages: ["German", "English"],
+      foodRestrictions: ["牛乳アレルギー"],
+      preferences: ["甘党"],
+      dislikes: [],
+      servicePreferences: ["静かな案内"],
+      mobilityPreferences: [],
+      restaurantPreferences: [],
+      activityPreferences: [],
+      roomPreferences: [],
+      notes: "",
+    },
+  },
+  {
+    id: "guest-b",
+    groupId: "group-a",
+    displayName: "B 様",
+    roomNumber: "1208",
+    profile: {
+      foodRestrictions: ["辛いものNG"],
+      preferences: [],
+      dislikes: [],
+      servicePreferences: [],
+      mobilityPreferences: [],
+      restaurantPreferences: [],
+      activityPreferences: [],
+      roomPreferences: [],
+      notes: "",
+    },
+  },
+  {
+    id: "guest-c",
+    groupId: "group-a",
+    displayName: "C 様",
+    roomNumber: "1209",
+    profile: {
+      foodRestrictions: [],
+      preferences: [],
+      dislikes: [],
+      servicePreferences: ["タクシー希望"],
+      mobilityPreferences: [],
+      restaurantPreferences: [],
+      activityPreferences: [],
+      roomPreferences: [],
+      notes: "翌朝6時に空港へ出発",
+    },
+  },
+];
